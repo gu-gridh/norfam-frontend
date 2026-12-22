@@ -18,7 +18,7 @@
 </template>
 
 <script>
-import "@gui/src/assets/css/base.css";
+import "./assets/base.css";
 import { mapGetters, mapMutations, mapState } from "vuex";
 import "typeface-antic-didone";
 import * as norfam from "@/services/norfam.service";

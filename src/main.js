@@ -2,8 +2,9 @@ import Vue from "vue";
 import App from "./App.vue";
 import router from "./router";
 import store from "./store";
-import cdhGui from "@gui/src/main";
+//import cdhGui from "@gui/src/main";
 import VueObserveVisibility from "vue-observe-visibility";
+import cdhGui from "@/gui/main";
 
 Vue.config.productionTip = false;
 

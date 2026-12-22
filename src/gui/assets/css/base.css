@@ -1,0 +1,73 @@
+html {
+  font-size: 20px;
+}
+
+.cdh-body {
+  display: flex;
+  flex-direction: column;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: black;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(245, 245, 245, 1) 0,
+    rgba(220, 220, 220, 0.9) 750px,
+    rgba(210, 210, 210, 0.8) 1000px
+  ); /* W3C */
+  -webkit-text-size-adjust: 100%;
+  font-family: "Barlow Condensed", sans-serif;
+}
+
+#app {
+  flex: 1;
+}
+
+body, #app {
+  min-height: 100vh;
+}
+
+/* Links */
+
+.cdh-body a {
+  color: inherit;
+  text-decoration: none;
+  font-weight: inherit;
+}
+
+/* Inputs */
+
+input[type="text"],
+select {
+  width: 100%;
+  outline: none;
+  display: inline-block;
+  border: 0px;
+  background-color: rgba(0, 0, 0, 1);
+  box-sizing: border-box;
+}
+
+::placeholder {
+  color: black;
+  opacity: 1; /* Firefox */
+}
+
+.cdh-body h1,
+.cdh-body h2,
+.cdh-body h3,
+.cdh-body h4,
+.cdh-body h5,
+.cdh-body h6 {
+  font-weight: inherit;
+}
+
+.cdh-body h1 {
+  font-size: 3rem;
+}
+
+.cdh-body h2 {
+  font-size: 1.65rem;
+}
