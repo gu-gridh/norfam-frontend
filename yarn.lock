@@ -2330,13 +2330,6 @@ case-sensitive-paths-webpack-plugin@^2.3.0:
   resolved "https://registry.yarnpkg.com/case-sensitive-paths-webpack-plugin/-/case-sensitive-paths-webpack-plugin-2.4.0.tgz#db64066c6422eed2e08cc14b986ca43796dbc6d4"
   integrity sha512-roIFONhcxog0JSSWbvVAh3OocukmSgpqOH6YpMkCvav/ySIV3JKg4Dc8vYtQjYi/UxpNE36r/9v+VqTQqgkYmw==
 
-cdh-gui-vue@./lib/GUITemplate:
-  version "0.1.0"
-  dependencies:
-    core-js "^2.6.5"
-    typeface-barlow-condensed "^1.1.13"
-    typeface-clicker-script "^1.1.13"
-
 chalk@^2.0.0, chalk@^2.1.0, chalk@^2.3.0:
   version "2.4.2"
   resolved "https://registry.yarnpkg.com/chalk/-/chalk-2.4.2.tgz#cd42541677a54333cf541a49108c1432b44c9424"
@@ -2605,11 +2598,6 @@ core-js-compat@^3.43.0, core-js-compat@^3.48.0, core-js-compat@^3.8.3:
   integrity sha512-Lms1atqlfKPJyc4eB3hMYNoRUWBa8lyg2TyZwff2NdnGTLciuOLpJfnvaurfb/5L3pZDiqiXvJ6VHj2SQhVUuw==
   dependencies:
     browserslist "^4.29.6"
-
-core-js@^2.6.5:
-  version "2.6.12"
-  resolved "https://registry.yarnpkg.com/core-js/-/core-js-2.6.12.tgz#d9333dfa7b065e347cc5682219d6f690859cc2ec"
-  integrity sha512-Kb2wC0fvsWfQrgk8HU5lW6U/Lcs8+9aaYcy4ZFc6DDlo4nZ7n70dEgE5rtR0oG6ufKDUnrwfWL1mXR5ljDatrQ==
 
 core-js@^3.40.0, core-js@^3.8.3:
   version "3.52.0"
@@ -6119,12 +6107,12 @@ typeface-antic-didone@^1.1.13:
 
 typeface-barlow-condensed@^1.1.13:
   version "1.1.13"
-  resolved "https://registry.yarnpkg.com/typeface-barlow-condensed/-/typeface-barlow-condensed-1.1.13.tgz#7173befda3843dd9744b514454f3a60ad3928eed"
+  resolved "https://registry.npmjs.org/typeface-barlow-condensed/-/typeface-barlow-condensed-1.1.13.tgz#7173befda3843dd9744b514454f3a60ad3928eed"
   integrity sha512-kTlWdhNDKYQ6XODA2LQ5EbpZngNEYLchUIr0eFU7Tp6EL9p62YsJbQbIdc78gu2DPcpuZ9U0313I+vuO119xlw==
 
 typeface-clicker-script@^1.1.13:
   version "1.1.13"
-  resolved "https://registry.yarnpkg.com/typeface-clicker-script/-/typeface-clicker-script-1.1.13.tgz#3aa3a91bffd47d0284468cf8c62c9ab6c97c3401"
+  resolved "https://registry.npmjs.org/typeface-clicker-script/-/typeface-clicker-script-1.1.13.tgz#3aa3a91bffd47d0284468cf8c62c9ab6c97c3401"
   integrity sha512-9klTpbZnucMVHGqznZIGPHR/Kd5pyK48R3Xznbo8kgRDTsg6zUGNnrRwiTXqlELgPmquWEoWOqdRR146lZIsYQ==
 
 unicode-canonical-property-names-ecmascript@^2.0.0:
